@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/vnit-nagpur-resume-template?ref=github)
 
-![VNIT Nagpur Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2595d-c76a-74c8-8827-7f91cda59321/1796801356502.webp)
+![VNIT Nagpur Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a2595d-c76a-74c8-8827-7f91cda59321/1796801356502.webp)
 
 [Download the sample PDF](vnit-nagpur-resume-template.pdf)
 
