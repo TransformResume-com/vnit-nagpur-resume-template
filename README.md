@@ -10,6 +10,14 @@
 
 An A4 resume for VNIT Nagpur students and graduates applying for campus placements and internships. It has a header with a logo, an education and certificates table, and grey section bars for thesis, projects, skills, experience and activities. No LaTeX to compile: edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+Students and graduates of VNIT Nagpur (VNIT) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+VNIT Nagpur resume template, VNIT Nagpur resume, VNIT Nagpur CV, VNIT resume template, A4 resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
